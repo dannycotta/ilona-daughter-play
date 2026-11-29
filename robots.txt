@@ -1,0 +1,5 @@
+User-agent: *
+# Allow crawlers to read the page's noindex tag.
+Disallow: /ilona-daughter-play/assets/
+Disallow: /ilona-daughter-play/maps/
+Disallow: /ilona-daughter-play/release.json
