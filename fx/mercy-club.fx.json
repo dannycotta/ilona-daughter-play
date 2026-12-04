@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "format": "ilona-fx-studio",
+  "mapId": "mercy-club",
+  "updatedAt": "2026-12-04T21:05:05.192Z",
+  "global": {
+    "enabled": true,
+    "heavy": true,
+    "ambient": 0,
+    "ambientColor": 1118749,
+    "exposure": 1,
+    "contrast": 1,
+    "saturation": 1,
+    "bloom": 0.15,
+    "vignette": 0,
+    "intensity": 1
+  },
+  "globalPost": {
+    "enabled": true,
+    "quality": "high",
+    "masterIntensity": 1,
+    "activePresetId": "clean-cinematic",
+    "passOrder": [
+      "temporal",
+      "distortion",
+      "color"
+    ],
+    "effects": {
+      "bloom": {
+        "enabled": false,
+        "intensity": 0.45,
+        "threshold": 0.58,
+        "radius": 1.4,
+        "color": 16777215
+      },
+      "filmHalation": {
+        "enabled": false,
+        "intensity": 0.38,
+        "threshold": 0.62,
+        "radius": 2.2,
+        "color": 16730923
+      },
+      "anamorphicFlare": {
+        "enabled": false,
+        "intensity": 0.42,
+        "threshold": 0.72,
+        "stretch": 2.4,
+        "color": 6080767
+      },
+      "colorGrading": {
+        "enabled": false,
+        "intensity": 1,
+        "exposure": 1,
+        "contrast": 1.08,
+        "saturation": 1.1,
+        "gamma": 1,
+        "temperature": 0,
+        "tint": 0,
+        "shadowTint": 1054760,
+        "shadowStrength": 0,
+        "highlightTint": 16771276,
+        "highlightStrength": 0
+      },
+      "chromaticAberration": {
+        "enabled": false,
+        "intensity": 0.35,
+        "radial": 0.75,
+        "angle": 0,
+        "speed": 0
+      },
+      "vhs": {
+        "enabled": false,
+        "intensity": 0.5,
+        "jitter": 0.35,
+        "tracking": 0.4,
+        "noise": 0.35,
+        "speed": 1
+      },
+      "analogColorBleeding": {
+        "enabled": false,
+        "intensity": 0.45,
+        "spread": 1.5
+      },
+      "glitch": {
+        "enabled": false,
+        "intensity": 0.45,
+        "frequency": 0.4,
+        "blockSize": 0.5,
+        "speed": 1.2
+      },
+      "lensDistortion": {
+        "enabled": false,
+        "intensity": 0.25,
+        "zoom": 1.03
+      },
+      "filmGrain": {
+        "enabled": false,
+        "intensity": 0.22,
+        "size": 1.2,
+        "lumaResponse": 0.5,
+        "speed": 1
+      },
+      "scanlines": {
+        "enabled": false,
+        "intensity": 0.28,
+        "density": 1,
+        "speed": 0.25,
+        "sharpness": 0.6
+      },
+      "crt": {
+        "enabled": false,
+        "curvature": 0.22,
+        "phosphor": 0.2,
+        "corners": 0.04
+      },
+      "vignette": {
+        "enabled": false,
+        "intensity": 0.42,
+        "radius": 0.72,
+        "softness": 0.45,
+        "color": 328970
+      },
+      "neonHalation": {
+        "enabled": false,
+        "intensity": 0.4,
+        "threshold": 0.52,
+        "radius": 2
+      },
+      "lightDiffusion": {
+        "enabled": false,
+        "intensity": 0.3,
+        "radius": 1.8
+      },
+      "lensGhosting": {
+        "enabled": false,
+        "intensity": 0.3,
+        "threshold": 0.72,
+        "color": 11035903
+      },
+      "lensDirt": {
+        "enabled": false,
+        "intensity": 0.35,
+        "scale": 1
+      },
+      "wetLens": {
+        "enabled": false,
+        "intensity": 0.4,
+        "speed": 0.8,
+        "density": 1
+      },
+      "softFocus": {
+        "enabled": false,
+        "intensity": 0.28,
+        "radius": 1.2
+      },
+      "tiltShift": {
+        "enabled": false,
+        "intensity": 0.55,
+        "focusY": 0.5,
+        "bandWidth": 0.25
+      },
+      "radialBlur": {
+        "enabled": false,
+        "intensity": 0.35,
+        "centerX": 0.5,
+        "centerY": 0.5
+      },
+      "directionalBlur": {
+        "enabled": false,
+        "intensity": 0.35,
+        "angle": 0
+      },
+      "temporal": {
+        "enabled": false,
+        "mode": "echo",
+        "intensity": 0.55,
+        "decay": 0.72,
+        "offset": 0.008,
+        "speed": 1
+      },
+      "analogFilmArtifacts": {
+        "enabled": false,
+        "intensity": 0.45,
+        "scratches": 0.35,
+        "lightLeaks": 0.4,
+        "filmBurn": 0,
+        "gateWeave": 0.25,
+        "speed": 1,
+        "leakColor": 16734760
+      },
+      "digitalArtifacts": {
+        "enabled": false,
+        "intensity": 0.45,
+        "datamosh": 0.3,
+        "pixelSort": 0.25,
+        "screenTear": 0.3,
+        "tapeStretch": 0,
+        "speed": 1
+      },
+      "cinematicStyle": {
+        "enabled": false,
+        "mode": "none",
+        "intensity": 0.65,
+        "primaryColor": 16723603,
+        "secondaryColor": 1497599,
+        "targetHue": 0.92
+      },
+      "dynamicEvent": {
+        "enabled": false,
+        "shockwave": 0,
+        "damagePulse": 0,
+        "heartbeat": 0,
+        "concussion": 0,
+        "flash": 0,
+        "tunnelVision": 0,
+        "timeWarp": 0,
+        "speed": 1,
+        "color": 16719416
+      }
+    },
+    "scenarios": {
+      "damage": {
+        "enabled": true,
+        "duration": 0.45,
+        "fadeIn": 0.04,
+        "fadeOut": 0.35,
+        "overrides": {
+          "chromaticAberration": {
+            "enabled": true,
+            "intensity": 0.9
+          },
+          "dynamicEvent": {
+            "enabled": true,
+            "damagePulse": 0.75,
+            "shockwave": 0.35,
+            "concussion": 0.25
+          }
+        }
+      },
+      "bulletTime": {
+        "enabled": true,
+        "fadeIn": 0.18,
+        "fadeOut": 0.28,
+        "overrides": {
+          "temporal": {
+            "enabled": true,
+            "mode": "slowmo",
+            "intensity": 0.65,
+            "decay": 0.78,
+            "offset": 0.006
+          },
+          "chromaticAberration": {
+            "enabled": true,
+            "intensity": 0.55,
+            "radial": 0.9
+          },
+          "vignette": {
+            "enabled": true,
+            "intensity": 0.55,
+            "radius": 0.65
+          },
+          "dynamicEvent": {
+            "enabled": true,
+            "timeWarp": 0.45,
+            "tunnelVision": 0.35
+          },
+          "colorGrading": {
+            "enabled": true,
+            "saturation": 0.72,
+            "contrast": 1.22,
+            "temperature": -0.25
+          }
+        }
+      },
+      "combatStart": {
+        "enabled": false,
+        "duration": 0.8,
+        "fadeIn": 0.08,
+        "fadeOut": 0.5,
+        "overrides": {
+          "dynamicEvent": {
+            "enabled": true,
+            "flash": 0.22
+          },
+          "colorGrading": {
+            "enabled": true,
+            "contrast": 1.15,
+            "saturation": 1.18
+          }
+        }
+      },
+      "roomCleared": {
+        "enabled": true,
+        "duration": 1.4,
+        "fadeIn": 0.1,
+        "fadeOut": 0.9,
+        "overrides": {
+          "bloom": {
+            "enabled": true,
+            "intensity": 0.75
+          },
+          "anamorphicFlare": {
+            "enabled": true,
+            "intensity": 0.55
+          },
+          "colorGrading": {
+            "enabled": true,
+            "exposure": 1.12,
+            "saturation": 1.2
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "quality": 3,
+      "seed": 13,
+      "windDirection": 0,
+      "wind": 0.16,
+      "density": 0.66,
+      "spread": 0.56,
+      "dissipation": 1.1,
+      "lightResponse": 0.55,
+      "size": 1,
+      "lifetime": 1,
+      "gravity": -0.3,
+      "arcX": 140,
+      "arcY": 0,
+      "branches": 0.6,
+      "core": 16774344,
+      "glowRadius": 120,
+      "flicker": 0.3,
+      "minimum": 0.1,
+      "maximum": 1,
+      "id": "bcc7db07-1817-45a6-8483-bf51996f8ef7",
+      "type": 70,
+      "name": "Synthwave-сетка",
+      "enabled": true,
+      "x": 962,
+      "y": 207,
+      "sx": 1,
+      "sy": 0.65,
+      "radius": 249,
+      "rotation": 0,
+      "color": 15728804,
+      "secondary": 16711769,
+      "intensity": 0.86,
+      "opacity": 1,
+      "falloff": 1.2,
+      "softness": 0.72,
+      "speed": 0.9,
+      "spin": 0,
+      "frequency": 1,
+      "pulse": 0,
+      "noise": 2,
+      "turbulence": 0.65,
+      "glow": 0.2,
+      "reflection": 1,
+      "blend": "ADD",
+      "depth": 0.22,
+      "react": 0,
+      "clip": null,
+      "heat": false,
+      "targets": {
+        "floor": true,
+        "architecture": false,
+        "furniture": false,
+        "ilona": true,
+        "enemies": true,
+        "blood": true,
+        "particles": true
+      },
+      "kind": "shaderLight",
+      "locked": false,
+      "masks": [
+        {
+          "id": "1cdbde94-8034-478f-b096-b92b58601d64",
+          "shape": "polygon",
+          "name": "Полигон",
+          "operation": "add",
+          "invert": false,
+          "visible": true,
+          "locked": false,
+          "feather": 0,
+          "rotation": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "points": [
+            {
+              "x": 849,
+              "y": 208
+            },
+            {
+              "x": 884,
+              "y": 233
+            },
+            {
+              "x": 1038,
+              "y": 232
+            },
+            {
+              "x": 1072,
+              "y": 204
+            },
+            {
+              "x": 1072,
+              "y": 188
+            },
+            {
+              "x": 1099,
+              "y": 200
+            },
+            {
+              "x": 1125,
+              "y": 178
+            },
+            {
+              "x": 1168,
+              "y": 179
+            },
+            {
+              "x": 1170,
+              "y": 233
+            },
+            {
+              "x": 1102,
+              "y": 235
+            },
+            {
+              "x": 1079,
+              "y": 236
+            },
+            {
+              "x": 1047,
+              "y": 268
+            },
+            {
+              "x": 967,
+              "y": 268
+            },
+            {
+              "x": 872,
+              "y": 270
+            },
+            {
+              "x": 840,
+              "y": 235
+            },
+            {
+              "x": 747,
+              "y": 234
+            },
+            {
+              "x": 747,
+              "y": 178
+            },
+            {
+              "x": 793,
+              "y": 178
+            },
+            {
+              "x": 819,
+              "y": 198
+            },
+            {
+              "x": 848,
+              "y": 192
+            }
+          ]
+        }
+      ],
+      "maskInvert": false,
+      "phase": 0
+    }
+  ],
+  "lightingSets": [
+    {
+      "id": "71df0d69-c902-4b94-8945-4fc1a0cd2e98",
+      "name": "DJ TRUSS — Световая ферма",
+      "x": 964,
+      "y": 21,
+      "scale": 1.3,
+      "rotation": 0,
+      "mirror": false,
+      "intensity": 1,
+      "speed": 1,
+      "opacity": 1,
+      "bpm": 116,
+      "phase": 0,
+      "haze": 1,
+      "reflections": 1,
+      "depth": 0,
+      "quality": 2,
+      "enabled": true,
+      "palette": [],
+      "cue": {
+        "trigger": "none",
+        "beats": 16,
+        "attack": 4,
+        "release": 4,
+        "idle": 1,
+        "peak": 1.5,
+        "peakSpeed": 1.15,
+        "alternate": []
+      },
+      "truss": {
+        "shape": "dj",
+        "mode": "wave",
+        "layer": "front",
+        "beamColor": 9756159,
+        "glintColor": 16311295,
+        "syncChannel": "",
+        "strobe": true,
+        "width": 500,
+        "height": 172,
+        "heads": 6,
+        "spacing": 100,
+        "fixtureScale": 1,
+        "beamLength": 260,
+        "beamWidth": 64,
+        "beamIntensity": 0.8,
+        "direction": 0,
+        "amplitude": 100,
+        "strobeRate": 1.6,
+        "strobeIntensity": 0.52,
+        "ballDiameter": 76,
+        "ballSpeed": 0.7,
+        "glintCount": 24,
+        "glintRadius": 210,
+        "glintSize": 11,
+        "glintIntensity": 0.68,
+        "material": {
+          "metal": 4337991,
+          "edge": 12476307,
+          "shadow": 1642277,
+          "highlight": 16754136,
+          "housing": 3876671,
+          "mount": 7620205,
+          "brightness": 1,
+          "contrast": 1,
+          "specular": 1.12,
+          "gloss": 0.8
+        }
+      },
+      "members": [],
+      "mask": null
+    },
+    {
+      "id": "af219346-60e3-4982-a572-e5bd1c2bb171",
+      "name": "DISCO BALL — Зеркальный шар",
+      "x": 961,
+      "y": 85,
+      "scale": 1,
+      "rotation": 0,
+      "mirror": false,
+      "intensity": 1,
+      "speed": 1,
+      "opacity": 1,
+      "bpm": 116,
+      "phase": 0,
+      "haze": 1,
+      "reflections": 1,
+      "depth": 0,
+      "quality": 2,
+      "enabled": true,
+      "palette": [],
+      "cue": {
+        "trigger": "none",
+        "beats": 16,
+        "attack": 4,
+        "release": 4,
+        "idle": 1,
+        "peak": 1.5,
+        "peakSpeed": 1.15,
+        "alternate": []
+      },
+      "truss": {
+        "shape": "ball",
+        "mode": "wave",
+        "layer": "floor",
+        "beamColor": 9756159,
+        "glintColor": 14754769,
+        "syncChannel": "",
+        "strobe": false,
+        "width": 292,
+        "height": 172,
+        "heads": 0,
+        "spacing": 100,
+        "fixtureScale": 1,
+        "beamLength": 260,
+        "beamWidth": 64,
+        "beamIntensity": 0.8,
+        "direction": 0,
+        "amplitude": 100,
+        "strobeRate": 1.6,
+        "strobeIntensity": 0.52,
+        "ballDiameter": 94,
+        "ballSpeed": 0.7,
+        "glintCount": 20,
+        "glintRadius": 235,
+        "glintSize": 11,
+        "glintIntensity": 0.68,
+        "material": {
+          "metal": 4337991,
+          "edge": 12476307,
+          "shadow": 1642277,
+          "highlight": 16754136,
+          "housing": 3876671,
+          "mount": 7620205,
+          "brightness": 1,
+          "contrast": 1,
+          "specular": 1.12,
+          "gloss": 0.8
+        },
+        "mirrorSurface": {
+          "base": 12284300,
+          "shade": 3413552,
+          "hot": 16773318,
+          "facetSize": 0.9,
+          "density": 1,
+          "brightness": 1.12,
+          "contrast": 1.15,
+          "glow": 1,
+          "stars": 10,
+          "starSize": 11,
+          "starBrightness": 0.87,
+          "palette": [
+            16736348,
+            16564805,
+            7726844,
+            11757311,
+            16315253
+          ]
+        },
+        "reflections": {
+          "speed": 0.2,
+          "softness": 0.45,
+          "palette": [],
+          "maskId": ""
+        }
+      },
+      "members": [],
+      "mask": null
+    },
+    {
+      "id": "c27e3e68-a020-4223-9767-b4f07ead084f",
+      "name": "TOWER TRUSS — Световая стойка",
+      "x": 634,
+      "y": 188,
+      "scale": 1,
+      "rotation": 0,
+      "mirror": false,
+      "intensity": 1,
+      "speed": 1,
+      "opacity": 1,
+      "bpm": 108,
+      "phase": 0,
+      "haze": 1,
+      "reflections": 1,
+      "depth": 0,
+      "quality": 2,
+      "enabled": true,
+      "palette": [],
+      "cue": {
+        "trigger": "none",
+        "beats": 16,
+        "attack": 4,
+        "release": 4,
+        "idle": 1,
+        "peak": 1.5,
+        "peakSpeed": 1.15,
+        "alternate": []
+      },
+      "truss": {
+        "shape": "tower",
+        "mode": "wave",
+        "layer": "front",
+        "beamColor": 16711867,
+        "glintColor": 16311295,
+        "syncChannel": "",
+        "strobe": true,
+        "width": 210,
+        "height": 42,
+        "heads": 4,
+        "spacing": 100,
+        "fixtureScale": 1,
+        "beamLength": 220,
+        "beamWidth": 64,
+        "beamIntensity": 0.8,
+        "direction": 0,
+        "amplitude": 100,
+        "strobeRate": 1.6,
+        "strobeIntensity": 0.52,
+        "ballDiameter": 76,
+        "ballSpeed": 0.7,
+        "glintCount": 24,
+        "glintRadius": 210,
+        "glintSize": 11,
+        "glintIntensity": 0.68,
+        "material": {
+          "metal": 4337991,
+          "edge": 12476307,
+          "shadow": 1642277,
+          "highlight": 16754136,
+          "housing": 3876671,
+          "mount": 7620205,
+          "brightness": 1,
+          "contrast": 1,
+          "specular": 1.12,
+          "gloss": 0.8
+        }
+      },
+      "members": [],
+      "mask": null
+    },
+    {
+      "id": "1d4e96bb-c4f4-4855-8ed8-715a62aad6ab",
+      "name": "TOWER TRUSS — Световая стойка",
+      "x": 1278,
+      "y": 187,
+      "scale": 1,
+      "rotation": 0,
+      "mirror": false,
+      "intensity": 1,
+      "speed": 1,
+      "opacity": 1,
+      "bpm": 108,
+      "phase": 0,
+      "haze": 1,
+      "reflections": 1,
+      "depth": 0,
+      "quality": 2,
+      "enabled": true,
+      "palette": [],
+      "cue": {
+        "trigger": "none",
+        "beats": 16,
+        "attack": 4,
+        "release": 4,
+        "idle": 1,
+        "peak": 1.5,
+        "peakSpeed": 1.15,
+        "alternate": []
+      },
+      "truss": {
+        "shape": "tower",
+        "mode": "wave",
+        "layer": "actors",
+        "beamColor": 16759155,
+        "glintColor": 16311295,
+        "syncChannel": "",
+        "strobe": true,
+        "width": 210,
+        "height": 42,
+        "heads": 4,
+        "spacing": 100,
+        "fixtureScale": 1,
+        "beamLength": 220,
+        "beamWidth": 64,
+        "beamIntensity": 0.8,
+        "direction": 0,
+        "amplitude": 100,
+        "strobeRate": 1.6,
+        "strobeIntensity": 0.52,
+        "ballDiameter": 76,
+        "ballSpeed": 0.7,
+        "glintCount": 24,
+        "glintRadius": 210,
+        "glintSize": 11,
+        "glintIntensity": 0.68,
+        "material": {
+          "metal": 4337991,
+          "edge": 12476307,
+          "shadow": 1642277,
+          "highlight": 16754136,
+          "housing": 3876671,
+          "mount": 7620205,
+          "brightness": 1,
+          "contrast": 1,
+          "specular": 1.12,
+          "gloss": 0.8
+        }
+      },
+      "members": [],
+      "mask": null
+    }
+  ]
+}
